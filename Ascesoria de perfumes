@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Asesorías de Perfumes</title>
+  <style>
+    body { font-family: Arial; background-color: #f9f9f9; margin: 20px; }
+    h1 { color: #444; }
+    .catalogo { display: flex; gap: 20px; }
+    .producto { border: 1px solid #ccc; padding: 10px; background: #fff; }
+  </style>
+</head>
+<body>
+  <h1>Bienvenido a mi página de asesorías de perfumes</h1>
+  <p>Te ayudo a elegir la fragancia perfecta para ti.</p>
+
+  <h2>Catálogo</h2
+  <div class="catalogo">
+    <div class="producto">
+      <h3>Perfume A</h3>
+      <p>Notas frescas y cítricas.</p>
+    </div>
+    <div class="producto">
+      <h3>Perfume B</h3>
+      <p>Notas intensas y amaderadas.</p>
+    </div>
+  </div>
+</body>
+</html> 
